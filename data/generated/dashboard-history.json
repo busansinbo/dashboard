@@ -2,10 +2,10 @@
   "meta": {
     "title": "부산 신용보증 통계",
     "year": 2026,
-    "updatedAt": "2026-10-31",
-    "periodLabel": "2026년 10월 기준",
+    "updatedAt": "2026-11-30",
+    "periodLabel": "2026년 11월 기준",
     "unit": "백만원",
-    "sourceSha256": "411c5d2292c32155ca96ed29915d5a4066ce89231cc332a11ab7d7c3c1b19eee",
+    "sourceSha256": "68c7dc935dd7eeea9a9198b4702596d7b877552ce3d14d1224865d96a6cbc322",
     "dataType": "actual",
     "aggregationScope": {
       "overall": "부산신용보증재단 관리 전체 보증(지역 제한 없음)",
@@ -649,6 +649,15 @@
       "accident_net_amount": 18634.484604,
       "guarantee_balance_count": 154960,
       "guarantee_balance_amount": 3199684.497021
+    },
+    {
+      "period": "2026-11",
+      "new_guarantee_count": 4082,
+      "new_guarantee_amount": 101852.195,
+      "accident_net_count": 1097,
+      "accident_net_amount": 19776.717123,
+      "guarantee_balance_count": 156416,
+      "guarantee_balance_amount": 3221078.860901
     }
   ],
   "dimensions": {
@@ -11852,6 +11861,166 @@
         "accident_net_amount": 450.278187,
         "guarantee_balance_count": 7119,
         "guarantee_balance_amount": 129603.239483
+      },
+      {
+        "period": "2026-11",
+        "label": "중구",
+        "new_guarantee_count": 185,
+        "new_guarantee_amount": 5164.365,
+        "accident_net_count": 48,
+        "accident_net_amount": 544.914521,
+        "guarantee_balance_count": 6288,
+        "guarantee_balance_amount": 122766.742178
+      },
+      {
+        "period": "2026-11",
+        "label": "북구",
+        "new_guarantee_count": 220,
+        "new_guarantee_amount": 5267.535,
+        "accident_net_count": 69,
+        "accident_net_amount": 1313.172452,
+        "guarantee_balance_count": 7235,
+        "guarantee_balance_amount": 131199.014114
+      },
+      {
+        "period": "2026-11",
+        "label": "사하구",
+        "new_guarantee_count": 191,
+        "new_guarantee_amount": 5195.1,
+        "accident_net_count": 107,
+        "accident_net_amount": 2151.909031,
+        "guarantee_balance_count": 11145,
+        "guarantee_balance_amount": 239132.964027
+      },
+      {
+        "period": "2026-11",
+        "label": "수영구",
+        "new_guarantee_count": 292,
+        "new_guarantee_amount": 7123.225,
+        "accident_net_count": 80,
+        "accident_net_amount": 1171.096436,
+        "guarantee_balance_count": 8965,
+        "guarantee_balance_amount": 178297.351585
+      },
+      {
+        "period": "2026-11",
+        "label": "남구",
+        "new_guarantee_count": 268,
+        "new_guarantee_amount": 6331.325,
+        "accident_net_count": 89,
+        "accident_net_amount": 1657.372963,
+        "guarantee_balance_count": 9506,
+        "guarantee_balance_amount": 191127.783701
+      },
+      {
+        "period": "2026-11",
+        "label": "기장군",
+        "new_guarantee_count": 199,
+        "new_guarantee_amount": 4366.36,
+        "accident_net_count": 73,
+        "accident_net_amount": 1347.64903,
+        "guarantee_balance_count": 11260,
+        "guarantee_balance_amount": 266365.871621
+      },
+      {
+        "period": "2026-11",
+        "label": "서구",
+        "new_guarantee_count": 111,
+        "new_guarantee_amount": 3153.61,
+        "accident_net_count": 23,
+        "accident_net_amount": 398.30232,
+        "guarantee_balance_count": 3887,
+        "guarantee_balance_amount": 80999.395395
+      },
+      {
+        "period": "2026-11",
+        "label": "영도구",
+        "new_guarantee_count": 112,
+        "new_guarantee_amount": 2754.22,
+        "accident_net_count": 17,
+        "accident_net_amount": 322.667394,
+        "guarantee_balance_count": 3679,
+        "guarantee_balance_amount": 68938.886404
+      },
+      {
+        "period": "2026-11",
+        "label": "부산진구",
+        "new_guarantee_count": 493,
+        "new_guarantee_amount": 12619.17,
+        "accident_net_count": 121,
+        "accident_net_amount": 2080.467086,
+        "guarantee_balance_count": 16997,
+        "guarantee_balance_amount": 345576.6187
+      },
+      {
+        "period": "2026-11",
+        "label": "동래구",
+        "new_guarantee_count": 313,
+        "new_guarantee_amount": 7442.7,
+        "accident_net_count": 94,
+        "accident_net_amount": 1682.661747,
+        "guarantee_balance_count": 11716,
+        "guarantee_balance_amount": 232357.39852
+      },
+      {
+        "period": "2026-11",
+        "label": "금정구",
+        "new_guarantee_count": 255,
+        "new_guarantee_amount": 6226.95,
+        "accident_net_count": 68,
+        "accident_net_amount": 1347.08417,
+        "guarantee_balance_count": 10162,
+        "guarantee_balance_amount": 205939.975754
+      },
+      {
+        "period": "2026-11",
+        "label": "해운대구",
+        "new_guarantee_count": 357,
+        "new_guarantee_amount": 8546.785,
+        "accident_net_count": 95,
+        "accident_net_amount": 1620.307389,
+        "guarantee_balance_count": 15326,
+        "guarantee_balance_amount": 298003.847566
+      },
+      {
+        "period": "2026-11",
+        "label": "동구",
+        "new_guarantee_count": 142,
+        "new_guarantee_amount": 3571.935,
+        "accident_net_count": 18,
+        "accident_net_amount": 380.119035,
+        "guarantee_balance_count": 5357,
+        "guarantee_balance_amount": 108485.360211
+      },
+      {
+        "period": "2026-11",
+        "label": "연제구",
+        "new_guarantee_count": 233,
+        "new_guarantee_amount": 5597.5,
+        "accident_net_count": 37,
+        "accident_net_amount": 590.72383,
+        "guarantee_balance_count": 9552,
+        "guarantee_balance_amount": 189819.835764
+      },
+      {
+        "period": "2026-11",
+        "label": "사상구",
+        "new_guarantee_count": 316,
+        "new_guarantee_amount": 7827.895,
+        "accident_net_count": 74,
+        "accident_net_amount": 1281.316887,
+        "guarantee_balance_count": 11271,
+        "guarantee_balance_amount": 234381.856127
+      },
+      {
+        "period": "2026-11",
+        "label": "강서구",
+        "new_guarantee_count": 394,
+        "new_guarantee_amount": 10635.02,
+        "accident_net_count": 76,
+        "accident_net_amount": 1792.251046,
+        "guarantee_balance_count": 12589,
+        "guarantee_balance_amount": 302761.643485
       }
     ],
     "age": [
@@ -15354,6 +15523,56 @@
         "accident_net_amount": 2924.367619,
         "guarantee_balance_count": 27424,
         "guarantee_balance_amount": 538267.975847
+      },
+      {
+        "period": "2026-11",
+        "label": "20대 이하",
+        "new_guarantee_count": 167,
+        "new_guarantee_amount": 3949.495,
+        "accident_net_count": 51,
+        "accident_net_amount": 770.545019,
+        "guarantee_balance_count": 7812,
+        "guarantee_balance_amount": 138559.213703
+      },
+      {
+        "period": "2026-11",
+        "label": "60대 이상",
+        "new_guarantee_count": 847,
+        "new_guarantee_amount": 21036.215,
+        "accident_net_count": 169,
+        "accident_net_amount": 3851.787941,
+        "guarantee_balance_count": 27887,
+        "guarantee_balance_amount": 547637.356322
+      },
+      {
+        "period": "2026-11",
+        "label": "50대",
+        "new_guarantee_count": 1208,
+        "new_guarantee_amount": 30033.795,
+        "accident_net_count": 298,
+        "accident_net_amount": 5084.951082,
+        "guarantee_balance_count": 44104,
+        "guarantee_balance_amount": 917446.805039
+      },
+      {
+        "period": "2026-11",
+        "label": "40대",
+        "new_guarantee_count": 1142,
+        "new_guarantee_amount": 28989.295,
+        "accident_net_count": 330,
+        "accident_net_amount": 5526.137467,
+        "guarantee_balance_count": 46628,
+        "guarantee_balance_amount": 996926.65734
+      },
+      {
+        "period": "2026-11",
+        "label": "30대",
+        "new_guarantee_count": 718,
+        "new_guarantee_amount": 17843.395,
+        "accident_net_count": 249,
+        "accident_net_amount": 4543.295614,
+        "guarantee_balance_count": 29985,
+        "guarantee_balance_amount": 620508.828497
       }
     ],
     "industry": [
@@ -29576,6 +29795,206 @@
         "accident_net_amount": 197.492911,
         "guarantee_balance_count": 4069,
         "guarantee_balance_amount": 65184.896107
+      },
+      {
+        "period": "2026-11",
+        "label": "가구 내 고용활동 및 달리 분류되지 않은 자가소비 생산활동(97~98)",
+        "new_guarantee_count": 0,
+        "new_guarantee_amount": 0,
+        "accident_net_count": 0,
+        "accident_net_amount": 0,
+        "guarantee_balance_count": 2,
+        "guarantee_balance_amount": 15.35
+      },
+      {
+        "period": "2026-11",
+        "label": "사업시설 관리, 사업 지원 및 임대 서비스업(74~76)",
+        "new_guarantee_count": 42,
+        "new_guarantee_amount": 687.4,
+        "accident_net_count": 36,
+        "accident_net_amount": 583.805873,
+        "guarantee_balance_count": 3712,
+        "guarantee_balance_amount": 70546.95263
+      },
+      {
+        "period": "2026-11",
+        "label": "농업, 임업 및 어업(01~03)",
+        "new_guarantee_count": 3,
+        "new_guarantee_amount": 128.5,
+        "accident_net_count": -1,
+        "accident_net_amount": 4.397269,
+        "guarantee_balance_count": 350,
+        "guarantee_balance_amount": 6356.840199
+      },
+      {
+        "period": "2026-11",
+        "label": "교육 서비스업(85)",
+        "new_guarantee_count": 209,
+        "new_guarantee_amount": 4505.64,
+        "accident_net_count": 44,
+        "accident_net_amount": 682.034269,
+        "guarantee_balance_count": 8998,
+        "guarantee_balance_amount": 159598.836474
+      },
+      {
+        "period": "2026-11",
+        "label": "광업(05~08)",
+        "new_guarantee_count": 0,
+        "new_guarantee_amount": 0,
+        "accident_net_count": 0,
+        "accident_net_amount": 0,
+        "guarantee_balance_count": 1,
+        "guarantee_balance_amount": 95
+      },
+      {
+        "period": "2026-11",
+        "label": "수도, 하수 및 폐기물 처리, 원료 재생업(36 ~ 39)",
+        "new_guarantee_count": 6,
+        "new_guarantee_amount": 208.75,
+        "accident_net_count": 2,
+        "accident_net_amount": 26.777,
+        "guarantee_balance_count": 145,
+        "guarantee_balance_amount": 3715.891176
+      },
+      {
+        "period": "2026-11",
+        "label": "전문, 과학 및 기술 서비스업(70~73)",
+        "new_guarantee_count": 124,
+        "new_guarantee_amount": 3291.25,
+        "accident_net_count": 35,
+        "accident_net_amount": 484.064242,
+        "guarantee_balance_count": 4216,
+        "guarantee_balance_amount": 88016.125509
+      },
+      {
+        "period": "2026-11",
+        "label": "정보통신업(58~63)",
+        "new_guarantee_count": 30,
+        "new_guarantee_amount": 716.45,
+        "accident_net_count": 9,
+        "accident_net_amount": 82.162082,
+        "guarantee_balance_count": 1186,
+        "guarantee_balance_amount": 22214.971408
+      },
+      {
+        "period": "2026-11",
+        "label": "도매 및 소매업(45~47)",
+        "new_guarantee_count": 1074,
+        "new_guarantee_amount": 28246.645,
+        "accident_net_count": 304,
+        "accident_net_amount": 5763.892394,
+        "guarantee_balance_count": 47285,
+        "guarantee_balance_amount": 988638.503193
+      },
+      {
+        "period": "2026-11",
+        "label": "건설업(41~42)",
+        "new_guarantee_count": 223,
+        "new_guarantee_amount": 5848.855,
+        "accident_net_count": 73,
+        "accident_net_amount": 1450.362659,
+        "guarantee_balance_count": 8028,
+        "guarantee_balance_amount": 173131.728401
+      },
+      {
+        "period": "2026-11",
+        "label": "전기, 가스, 증기 및 공기조절 공급업(35)",
+        "new_guarantee_count": 0,
+        "new_guarantee_amount": 0,
+        "accident_net_count": 0,
+        "accident_net_amount": 0,
+        "guarantee_balance_count": 19,
+        "guarantee_balance_amount": 454.972331
+      },
+      {
+        "period": "2026-11",
+        "label": "제조업(10~34)",
+        "new_guarantee_count": 251,
+        "new_guarantee_amount": 7281.625,
+        "accident_net_count": 100,
+        "accident_net_amount": 2009.91863,
+        "guarantee_balance_count": 11649,
+        "guarantee_balance_amount": 294900.988367
+      },
+      {
+        "period": "2026-11",
+        "label": "협회 및 단체, 수리 및 기타 개인 서비스업(94~96)",
+        "new_guarantee_count": 336,
+        "new_guarantee_amount": 6850.405,
+        "accident_net_count": 75,
+        "accident_net_amount": 928.586286,
+        "guarantee_balance_count": 11432,
+        "guarantee_balance_amount": 184107.734276
+      },
+      {
+        "period": "2026-11",
+        "label": "부동산업(68)",
+        "new_guarantee_count": 181,
+        "new_guarantee_amount": 4065.35,
+        "accident_net_count": 15,
+        "accident_net_amount": 235.820268,
+        "guarantee_balance_count": 4167,
+        "guarantee_balance_amount": 67386.582219
+      },
+      {
+        "period": "2026-11",
+        "label": "운수 및 창고업(49~52)",
+        "new_guarantee_count": 443,
+        "new_guarantee_amount": 11233.13,
+        "accident_net_count": 46,
+        "accident_net_amount": 1079.832165,
+        "guarantee_balance_count": 12887,
+        "guarantee_balance_amount": 277473.750934
+      },
+      {
+        "period": "2026-11",
+        "label": "금융 및 보험업(64~66)",
+        "new_guarantee_count": 22,
+        "new_guarantee_amount": 239.465,
+        "accident_net_count": 3,
+        "accident_net_amount": 12.012098,
+        "guarantee_balance_count": 634,
+        "guarantee_balance_amount": 3920.966425
+      },
+      {
+        "period": "2026-11",
+        "label": "숙박 및 음식점업(55~56)",
+        "new_guarantee_count": 1001,
+        "new_guarantee_amount": 25474.18,
+        "accident_net_count": 329,
+        "accident_net_amount": 5883.528955,
+        "guarantee_balance_count": 36892,
+        "guarantee_balance_amount": 778322.046331
+      },
+      {
+        "period": "2026-11",
+        "label": "예술, 스포츠 및 여가관련 서비스업(90~91)",
+        "new_guarantee_count": 113,
+        "new_guarantee_amount": 2510.05,
+        "accident_net_count": 22,
+        "accident_net_amount": 346.232843,
+        "guarantee_balance_count": 4281,
+        "guarantee_balance_amount": 80704.24971
+      },
+      {
+        "period": "2026-11",
+        "label": "보건업 및 사회복지 서비스업(86~87)",
+        "new_guarantee_count": 24,
+        "new_guarantee_amount": 564.5,
+        "accident_net_count": 5,
+        "accident_net_amount": 203.29009,
+        "guarantee_balance_count": 525,
+        "guarantee_balance_amount": 21343.923385
+      },
+      {
+        "period": "2026-11",
+        "label": "공공행정, 국방 및 사회보장 행정(84)",
+        "new_guarantee_count": 0,
+        "new_guarantee_amount": 0,
+        "accident_net_count": 0,
+        "accident_net_amount": 0,
+        "guarantee_balance_count": 7,
+        "guarantee_balance_amount": 133.447933
       }
     ],
     "tenure": [
@@ -39378,6 +39797,146 @@
         "accident_net_amount": 1502.418043,
         "guarantee_balance_count": 12013,
         "guarantee_balance_amount": 219339.71831
+      },
+      {
+        "period": "2026-11",
+        "label": "2년이하",
+        "new_guarantee_count": 489,
+        "new_guarantee_amount": 11940.775,
+        "accident_net_count": 182,
+        "accident_net_amount": 2882.470697,
+        "guarantee_balance_count": 19240,
+        "guarantee_balance_amount": 391128.300486
+      },
+      {
+        "period": "2026-11",
+        "label": "1년이하",
+        "new_guarantee_count": 312,
+        "new_guarantee_amount": 7058.41,
+        "accident_net_count": 97,
+        "accident_net_amount": 1420.762011,
+        "guarantee_balance_count": 12033,
+        "guarantee_balance_amount": 218637.103639
+      },
+      {
+        "period": "2026-11",
+        "label": "5년이하",
+        "new_guarantee_count": 268,
+        "new_guarantee_amount": 6601.81,
+        "accident_net_count": 95,
+        "accident_net_amount": 2016.968639,
+        "guarantee_balance_count": 10991,
+        "guarantee_balance_amount": 230661.879867
+      },
+      {
+        "period": "2026-11",
+        "label": "3년이하",
+        "new_guarantee_count": 360,
+        "new_guarantee_amount": 9391.77,
+        "accident_net_count": 138,
+        "accident_net_amount": 2220.929465,
+        "guarantee_balance_count": 15232,
+        "guarantee_balance_amount": 311650.024984
+      },
+      {
+        "period": "2026-11",
+        "label": "3개월이하",
+        "new_guarantee_count": 16,
+        "new_guarantee_amount": 430,
+        "accident_net_count": 18,
+        "accident_net_amount": 324.974369,
+        "guarantee_balance_count": 2734,
+        "guarantee_balance_amount": 44023.709582
+      },
+      {
+        "period": "2026-11",
+        "label": "4년이하",
+        "new_guarantee_count": 304,
+        "new_guarantee_amount": 7483.73,
+        "accident_net_count": 112,
+        "accident_net_amount": 1921.056243,
+        "guarantee_balance_count": 12301,
+        "guarantee_balance_amount": 254327.536713
+      },
+      {
+        "period": "2026-11",
+        "label": "20년이하",
+        "new_guarantee_count": 272,
+        "new_guarantee_amount": 6711.7,
+        "accident_net_count": 38,
+        "accident_net_amount": 854.823383,
+        "guarantee_balance_count": 9621,
+        "guarantee_balance_amount": 206506.006845
+      },
+      {
+        "period": "2026-11",
+        "label": "값없음",
+        "new_guarantee_count": 0,
+        "new_guarantee_amount": 0,
+        "accident_net_count": 0,
+        "accident_net_amount": 0,
+        "guarantee_balance_count": 2,
+        "guarantee_balance_amount": 26.355183
+      },
+      {
+        "period": "2026-11",
+        "label": "7년이하",
+        "new_guarantee_count": 204,
+        "new_guarantee_amount": 4897.895,
+        "accident_net_count": 59,
+        "accident_net_amount": 1214.885942,
+        "guarantee_balance_count": 8818,
+        "guarantee_balance_amount": 184123.309484
+      },
+      {
+        "period": "2026-11",
+        "label": "20년초과",
+        "new_guarantee_count": 362,
+        "new_guarantee_amount": 9521.77,
+        "accident_net_count": 37,
+        "accident_net_amount": 836.070351,
+        "guarantee_balance_count": 10887,
+        "guarantee_balance_amount": 242986.247783
+      },
+      {
+        "period": "2026-11",
+        "label": "6개월이하",
+        "new_guarantee_count": 200,
+        "new_guarantee_amount": 4929.175,
+        "accident_net_count": 58,
+        "accident_net_amount": 954.700873,
+        "guarantee_balance_count": 5932,
+        "guarantee_balance_amount": 107174.14477
+      },
+      {
+        "period": "2026-11",
+        "label": "6년이하",
+        "new_guarantee_count": 239,
+        "new_guarantee_amount": 5809.495,
+        "accident_net_count": 94,
+        "accident_net_amount": 1852.101439,
+        "guarantee_balance_count": 10117,
+        "guarantee_balance_amount": 206930.162418
+      },
+      {
+        "period": "2026-11",
+        "label": "10년이하",
+        "new_guarantee_count": 540,
+        "new_guarantee_amount": 14079.32,
+        "accident_net_count": 85,
+        "accident_net_amount": 1472.485882,
+        "guarantee_balance_count": 19462,
+        "guarantee_balance_amount": 418157.119979
+      },
+      {
+        "period": "2026-11",
+        "label": "15년이하",
+        "new_guarantee_count": 516,
+        "new_guarantee_amount": 12996.345,
+        "accident_net_count": 84,
+        "accident_net_amount": 1804.487829,
+        "guarantee_balance_count": 19046,
+        "guarantee_balance_amount": 404746.959168
       }
     ]
   }

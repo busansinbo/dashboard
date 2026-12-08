@@ -5,7 +5,7 @@
   const fields = {
     newGuarantee: { label: "신규보증 실행", amount: "new_guarantee_amount", count: "new_guarantee_count", unit: "백만원", color: "#1769aa" },
     balance: { label: "보증잔액", amount: "guarantee_balance_amount", count: "guarantee_balance_count", unit: "백만원", color: "#305b88" },
-    accidents: { label: "사고발생 순증", amount: "accident_net_amount", count: "accident_net_count", unit: "백만원", color: "#43a8c5" },
+    accidents: { label: "사고발생 순증", amount: "accident_net_amount", count: "accident_net_count", unit: "백만원", color: "#a94e49" },
     accidentRate: { label: "연간환산 사고발생 순증률", amount: "accidentRate", unit: "%", color: "#d85959" }
   };
   const dimensions = { district: "구·군", industry: "업종", age: "연령대", tenure: "업력" };

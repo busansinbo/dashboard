@@ -158,3 +158,22 @@ body{background:#fff;color:#172a3a}.dashboard-shell{max-width:1500px}.hero{max-w
 /* Final audit adjustments */
 @media(min-width:861px){.sidebar-title b{font-size:14px;letter-spacing:-.045em;white-space:nowrap}}
 .economy-chart-legend i.accident{background:#a5524c}.economy-accident-line{stroke:#a5524c}.economy-accident-point,.economy-external-point{transition:r .16s ease,opacity .16s ease}.economy-accident-point:hover,.economy-external-point:hover{r:4.5;opacity:.9}
+
+/* Local review: use a consistent risk palette throughout the accident analysis view. */
+#accident-analysis-host .tabs button[aria-selected="true"]{color:#934b46}
+#accident-analysis-host .tabs button[aria-selected="true"]:after{background:#a94e49}
+#accident-analysis-host .metric-switch button.active{color:#fff;background:#a94e49}
+#accident-analysis-host .range-switch button.active{color:#8d433e;background:#f8ecea}
+#accident-analysis-host .analysis-current>div:nth-child(2) b{color:#934b46}
+#accident-analysis-host .bar-fill{background:#b75b55!important}
+#accident-analysis-host .unknown-row .bar-fill{background:#8d99a3!important}
+#accident-analysis-host .rank-row.selected .rank-name,
+#accident-analysis-host .rank-row.selected .rank-value{color:#8d433e}
+#accident-analysis-host .rank-row.selected .bar-track{box-shadow:0 0 0 2px rgba(169,78,73,.15)}
+#accident-analysis-host .distribution-track i{background:#b75b55}
+#accident-analysis-host .distribution-item.selected .distribution-track i{background:#8d433e}
+#accident-analysis-host .table-wrap tr.selected{box-shadow:inset 2px 0 0 #a94e49;background:#fcf1ef}
+#accident-analysis-host .line-tooltip span{color:#934b46}
+#accident-analysis-host .district-shape:hover path,
+#accident-analysis-host .district-shape:focus path{stroke:#a94e49}
+#accident-analysis-host .district-shape.selected path{stroke:#7f3733}

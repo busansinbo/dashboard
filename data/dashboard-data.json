@@ -2,10 +2,10 @@
   "meta": {
     "title": "부산 신용보증 통계",
     "year": 2026,
-    "updatedAt": "2026-10-31",
-    "periodLabel": "2026년 10월 기준",
+    "updatedAt": "2026-11-30",
+    "periodLabel": "2026년 11월 기준",
     "unit": "백만원",
-    "sourceSha256": "411c5d2292c32155ca96ed29915d5a4066ce89231cc332a11ab7d7c3c1b19eee",
+    "sourceSha256": "68c7dc935dd7eeea9a9198b4702596d7b877552ce3d14d1224865d96a6cbc322",
     "dataType": "actual",
     "aggregationScope": {
       "overall": "부산신용보증재단 관리 전체 보증(지역 제한 없음)",
@@ -579,278 +579,286 @@
       "accidentRate": 6.1971,
       "balance": 3199684.497021,
       "period": "2026-10"
+    },
+    {
+      "label": "11월",
+      "newGuarantee": 101852.195,
+      "accidents": 19776.717123,
+      "accidentRate": 6.274,
+      "balance": 3221078.860901,
+      "period": "2026-11"
     }
   ],
   "district": [
     {
       "label": "부산진구",
-      "newGuarantee": 13572.99,
-      "accidents": 1887.381868,
-      "accidentRate": 7.1124,
-      "balance": 341343.654443
+      "newGuarantee": 12619.17,
+      "accidents": 2080.467086,
+      "accidentRate": 7.0522,
+      "balance": 345576.6187
     },
     {
       "label": "강서구",
-      "newGuarantee": 10725.85,
-      "accidents": 1693.510634,
-      "accidentRate": 5.2482,
-      "balance": 299780.64416
+      "newGuarantee": 10635.02,
+      "accidents": 1792.251046,
+      "accidentRate": 5.3767,
+      "balance": 302761.643485
     },
     {
       "label": "해운대구",
-      "newGuarantee": 10198.105,
-      "accidents": 1235.257766,
-      "accidentRate": 5.9036,
-      "balance": 297762.24465
+      "newGuarantee": 8546.785,
+      "accidents": 1620.307389,
+      "accidentRate": 5.9632,
+      "balance": 298003.847566
     },
     {
       "label": "기장군",
-      "newGuarantee": 9785.1,
-      "accidents": 2151.006932,
-      "accidentRate": 5.3121,
-      "balance": 267308.711472
+      "newGuarantee": 4366.36,
+      "accidents": 1347.64903,
+      "accidentRate": 5.405,
+      "balance": 266365.871621
     },
     {
       "label": "사하구",
-      "newGuarantee": 13192.975,
-      "accidents": 1182.175322,
-      "accidentRate": 6.255,
-      "balance": 239342.059151
+      "newGuarantee": 5195.1,
+      "accidents": 2151.909031,
+      "accidentRate": 6.6816,
+      "balance": 239132.964027
     },
     {
       "label": "사상구",
-      "newGuarantee": 10836.175,
-      "accidents": 1709.533367,
-      "accidentRate": 5.6312,
-      "balance": 232767.831529
+      "newGuarantee": 7827.895,
+      "accidents": 1281.316887,
+      "accidentRate": 5.6876,
+      "balance": 234381.856127
     },
     {
       "label": "동래구",
-      "newGuarantee": 9655.725,
-      "accidents": 1440.047364,
-      "accidentRate": 6.3292,
-      "balance": 231023.883282
+      "newGuarantee": 7442.7,
+      "accidents": 1682.661747,
+      "accidentRate": 6.5191,
+      "balance": 232357.39852
     },
     {
       "label": "금정구",
-      "newGuarantee": 6478.175,
-      "accidents": 1314.222623,
-      "accidentRate": 6.4849,
-      "balance": 204864.951204
+      "newGuarantee": 6226.95,
+      "accidents": 1347.08417,
+      "accidentRate": 6.5865,
+      "balance": 205939.975754
     },
     {
       "label": "남구",
-      "newGuarantee": 6786.58,
-      "accidents": 872.150255,
-      "accidentRate": 5.6725,
-      "balance": 189548.012929
+      "newGuarantee": 6331.325,
+      "accidents": 1657.372963,
+      "accidentRate": 6.068,
+      "balance": 191127.783701
     },
     {
       "label": "연제구",
-      "newGuarantee": 6795.485,
-      "accidents": 1215.12685,
-      "accidentRate": 6.8862,
-      "balance": 188873.042243
+      "newGuarantee": 5597.5,
+      "accidents": 590.72383,
+      "accidentRate": 6.5765,
+      "balance": 189819.835764
     },
     {
       "label": "수영구",
-      "newGuarantee": 6338.38,
-      "accidents": 1328.16227,
-      "accidentRate": 6.2919,
-      "balance": 176362.111086
+      "newGuarantee": 7123.225,
+      "accidents": 1171.096436,
+      "accidentRate": 6.3824,
+      "balance": 178297.351585
     },
     {
       "label": "북구",
-      "newGuarantee": 7769.72,
-      "accidents": 450.278187,
-      "accidentRate": 6.5238,
-      "balance": 129603.239483
+      "newGuarantee": 5267.535,
+      "accidents": 1313.172452,
+      "accidentRate": 6.9594,
+      "balance": 131199.014114
     },
     {
       "label": "중구",
-      "newGuarantee": 2496.66,
-      "accidents": 565.760421,
-      "accidentRate": 6.4447,
-      "balance": 121077.702326
+      "newGuarantee": 5164.365,
+      "accidents": 544.914521,
+      "accidentRate": 6.2702,
+      "balance": 122766.742178
     },
     {
       "label": "동구",
-      "newGuarantee": 3839.25,
-      "accidents": 603.390688,
-      "accidentRate": 5.8283,
-      "balance": 107192.648644
+      "newGuarantee": 3571.935,
+      "accidents": 380.119035,
+      "accidentRate": 5.6245,
+      "balance": 108485.360211
     },
     {
       "label": "서구",
-      "newGuarantee": 2204.2,
-      "accidents": 557.953288,
-      "accidentRate": 8.1576,
-      "balance": 80768.863678
+      "newGuarantee": 3153.61,
+      "accidents": 398.30232,
+      "accidentRate": 7.9411,
+      "balance": 80999.395395
     },
     {
       "label": "영도구",
-      "newGuarantee": 2235.6,
-      "accidents": 56.637534,
-      "accidentRate": 5.5015,
-      "balance": 67663.52376
+      "newGuarantee": 2754.22,
+      "accidents": 322.667394,
+      "accidentRate": 5.4262,
+      "balance": 68938.886404
     }
   ],
   "age": [
     {
       "label": "20대 이하",
-      "newGuarantee": 3578.55,
-      "accidents": 699.993398,
-      "accidentRate": 9.0647,
-      "balance": 139620.660971
+      "newGuarantee": 3949.495,
+      "accidents": 770.545019,
+      "accidentRate": 8.9215,
+      "balance": 138559.213703
     },
     {
       "label": "30대",
-      "newGuarantee": 22421.83,
-      "accidents": 3659.07713,
-      "accidentRate": 7.3777,
-      "balance": 620981.981606
+      "newGuarantee": 17843.395,
+      "accidents": 4543.295614,
+      "accidentRate": 7.5203,
+      "balance": 620508.828497
     },
     {
       "label": "40대",
-      "newGuarantee": 35490.065,
-      "accidents": 5825.858457,
-      "accidentRate": 6.5335,
-      "balance": 992248.105953
+      "newGuarantee": 28989.295,
+      "accidents": 5526.137467,
+      "accidentRate": 6.5245,
+      "balance": 996926.65734
     },
     {
       "label": "50대",
-      "newGuarantee": 37467.935,
-      "accidents": 5525.188,
-      "accidentRate": 5.4369,
-      "balance": 908565.772644
+      "newGuarantee": 30033.795,
+      "accidents": 5084.951082,
+      "accidentRate": 5.5064,
+      "balance": 917446.805039
     },
     {
       "label": "60대 이상",
-      "newGuarantee": 24050.57,
-      "accidents": 2924.367619,
-      "accidentRate": 4.7545,
-      "balance": 538267.975847
+      "newGuarantee": 21036.215,
+      "accidents": 3851.787941,
+      "accidentRate": 5.022,
+      "balance": 547637.356322
     }
   ],
   "industry": [
     {
       "label": "도매 및 소매업(45~47)",
-      "newGuarantee": 32320.645,
-      "accidents": 5944.88213,
-      "accidentRate": 5.9218,
-      "balance": 985354.283492
+      "newGuarantee": 28246.645,
+      "accidents": 5763.892394,
+      "accidentRate": 6.0092,
+      "balance": 988638.503193
     },
     {
       "label": "숙박 및 음식점업(55~56)",
-      "newGuarantee": 31955.65,
-      "accidents": 5336.350294,
-      "accidentRate": 7.6755,
-      "balance": 772919.302165
+      "newGuarantee": 25474.18,
+      "accidents": 5883.528955,
+      "accidentRate": 7.7637,
+      "balance": 778322.046331
     },
     {
       "label": "제조업(10~34)",
-      "newGuarantee": 10962.915,
-      "accidents": 1291.584525,
-      "accidentRate": 5.0038,
-      "balance": 293756.619626
+      "newGuarantee": 7281.625,
+      "accidents": 2009.91863,
+      "accidentRate": 5.2815,
+      "balance": 294900.988367
     },
     {
       "label": "운수 및 창고업(49~52)",
-      "newGuarantee": 10502.245,
-      "accidents": 1527.79766,
-      "accidentRate": 6.1035,
-      "balance": 274068.056911
+      "newGuarantee": 11233.13,
+      "accidents": 1079.832165,
+      "accidentRate": 5.9123,
+      "balance": 277473.750934
     },
     {
       "label": "협회 및 단체, 수리 및 기타 개인 서비스업(94~96)",
-      "newGuarantee": 8634.785,
-      "accidents": 1043.73969,
-      "accidentRate": 6.1854,
-      "balance": 182063.138972
+      "newGuarantee": 6850.405,
+      "accidents": 928.586286,
+      "accidentRate": 6.1185,
+      "balance": 184107.734276
     },
     {
       "label": "건설업(41~42)",
-      "newGuarantee": 5070.65,
-      "accidents": 1570.270765,
-      "accidentRate": 7.2128,
-      "balance": 171134.148369
+      "newGuarantee": 5848.855,
+      "accidents": 1450.362659,
+      "accidentRate": 7.4047,
+      "balance": 173131.728401
     },
     {
       "label": "교육 서비스업(85)",
-      "newGuarantee": 7796.59,
-      "accidents": 700.687392,
-      "accidentRate": 4.4446,
-      "balance": 158905.105235
+      "newGuarantee": 4505.64,
+      "accidents": 682.034269,
+      "accidentRate": 4.4948,
+      "balance": 159598.836474
     },
     {
       "label": "전문, 과학 및 기술 서비스업(70~73)",
-      "newGuarantee": 3476.4,
-      "accidents": 41.905653,
-      "accidentRate": 5.9389,
-      "balance": 86728.638788
+      "newGuarantee": 3291.25,
+      "accidents": 484.064242,
+      "accidentRate": 5.9274,
+      "balance": 88016.125509
     },
     {
       "label": "예술, 스포츠 및 여가관련 서비스업(90~91)",
-      "newGuarantee": 2737.85,
-      "accidents": 279.784611,
-      "accidentRate": 4.2483,
-      "balance": 80459.122954
+      "newGuarantee": 2510.05,
+      "accidents": 346.232843,
+      "accidentRate": 4.3238,
+      "balance": 80704.24971
     },
     {
       "label": "사업시설 관리, 사업 지원 및 임대 서비스업(74~76)",
-      "newGuarantee": 2449.45,
-      "accidents": 320.700321,
-      "accidentRate": 5.6032,
-      "balance": 70706.782101
+      "newGuarantee": 687.4,
+      "accidents": 583.805873,
+      "accidentRate": 6.0158,
+      "balance": 70546.95263
     },
     {
       "label": "부동산업(68)",
-      "newGuarantee": 5650.25,
-      "accidents": 197.492911,
-      "accidentRate": 4.5491,
-      "balance": 65184.896107
+      "newGuarantee": 4065.35,
+      "accidents": 235.820268,
+      "accidentRate": 4.3877,
+      "balance": 67386.582219
     },
     {
       "label": "정보통신업(58~63)",
-      "newGuarantee": 811.7,
-      "accidents": 225.144794,
-      "accidentRate": 7.1014,
-      "balance": 22175.441543
+      "newGuarantee": 716.45,
+      "accidents": 82.162082,
+      "accidentRate": 6.8562,
+      "balance": 22214.971408
     },
     {
       "label": "보건업 및 사회복지 서비스업(86~87)",
-      "newGuarantee": 421.5,
-      "accidents": -4.744971,
-      "accidentRate": 1.6703,
-      "balance": 21587.264446
+      "newGuarantee": 564.5,
+      "accidents": 203.29009,
+      "accidentRate": 2.5785,
+      "balance": 21343.923385
     },
     {
       "label": "농업, 임업 및 어업(01~03)",
-      "newGuarantee": 81.5,
-      "accidents": 112.311734,
-      "accidentRate": 8.2472,
-      "balance": 6444.320237
+      "newGuarantee": 128.5,
+      "accidents": 4.397269,
+      "accidentRate": 7.6853,
+      "balance": 6356.840199
     },
     {
       "label": "금융 및 보험업(64~66)",
-      "newGuarantee": 93.07,
-      "accidents": 46.577095,
-      "accidentRate": 8.9778,
-      "balance": 3882.360677
+      "newGuarantee": 239.465,
+      "accidents": 12.012098,
+      "accidentRate": 8.4257,
+      "balance": 3920.966425
     },
     {
       "label": "수도, 하수 및 폐기물 처리, 원료 재생업(36 ~ 39)",
-      "newGuarantee": 43.75,
-      "accidents": 0,
-      "accidentRate": 2.9852,
-      "balance": 3596.413442
+      "newGuarantee": 208.75,
+      "accidents": 26.777,
+      "accidentRate": 3.4172,
+      "balance": 3715.891176
     },
     {
       "label": "전기, 가스, 증기 및 공기조절 공급업(35)",
       "newGuarantee": 0,
       "accidents": 0,
-      "accidentRate": 21.2817,
-      "balance": 464.554007
+      "accidentRate": 19.7781,
+      "balance": 454.972331
     },
     {
       "label": "공공행정, 국방 및 사회보장 행정(84)",
@@ -864,114 +872,114 @@
       "newGuarantee": 0,
       "accidents": 0,
       "accidentRate": 0.0,
-      "balance": 105.000016
+      "balance": 95
     },
     {
       "label": "가구 내 고용활동 및 달리 분류되지 않은 자가소비 생산활동(97~98)",
       "newGuarantee": 0,
       "accidents": 0,
       "accidentRate": 0.0,
-      "balance": 15.6
+      "balance": 15.35
     }
   ],
   "tenure": [
     {
       "label": "10년이하",
-      "newGuarantee": 18186.76,
-      "accidents": 3676.095407,
-      "accidentRate": 5.9505,
-      "balance": 412071.101348
+      "newGuarantee": 14079.32,
+      "accidents": 1472.485882,
+      "accidentRate": 5.722,
+      "balance": 418157.119979
     },
     {
       "label": "15년이하",
-      "newGuarantee": 17439.72,
-      "accidents": 1495.288034,
-      "accidentRate": 4.5793,
-      "balance": 400031.032192
+      "newGuarantee": 12996.345,
+      "accidents": 1804.487829,
+      "accidentRate": 4.6066,
+      "balance": 404746.959168
     },
     {
       "label": "2년이하",
-      "newGuarantee": 13015.38,
-      "accidents": 2602.383771,
-      "accidentRate": 8.21,
-      "balance": 391657.779776
+      "newGuarantee": 11940.775,
+      "accidents": 2882.470697,
+      "accidentRate": 8.288,
+      "balance": 391128.300486
     },
     {
       "label": "3년이하",
-      "newGuarantee": 10857.145,
-      "accidents": 1932.738816,
-      "accidentRate": 7.1453,
-      "balance": 310789.150812
+      "newGuarantee": 9391.77,
+      "accidents": 2220.929465,
+      "accidentRate": 7.2643,
+      "balance": 311650.024984
     },
     {
       "label": "4년이하",
-      "newGuarantee": 8515.06,
-      "accidents": 1439.970929,
-      "accidentRate": 7.059,
-      "balance": 252981.387542
+      "newGuarantee": 7483.73,
+      "accidents": 1921.056243,
+      "accidentRate": 7.2164,
+      "balance": 254327.536713
     },
     {
       "label": "20년초과",
-      "newGuarantee": 11686.86,
-      "accidents": 660.733811,
-      "accidentRate": 2.5788,
-      "balance": 237928.919547
+      "newGuarantee": 9521.77,
+      "accidents": 836.070351,
+      "accidentRate": 2.6743,
+      "balance": 242986.247783
     },
     {
       "label": "5년이하",
-      "newGuarantee": 7790.58,
-      "accidents": 1436.2165,
-      "accidentRate": 7.0698,
-      "balance": 230300.344328
+      "newGuarantee": 6601.81,
+      "accidents": 2016.968639,
+      "accidentRate": 7.3803,
+      "balance": 230661.879867
     },
     {
       "label": "1년이하",
-      "newGuarantee": 7462.645,
-      "accidents": 1502.418043,
-      "accidentRate": 7.6211,
-      "balance": 219339.71831
+      "newGuarantee": 7058.41,
+      "accidents": 1420.762011,
+      "accidentRate": 7.669,
+      "balance": 218637.103639
     },
     {
       "label": "6년이하",
-      "newGuarantee": 7331.485,
-      "accidents": 893.894918,
-      "accidentRate": 6.2207,
-      "balance": 205618.554781
+      "newGuarantee": 5809.495,
+      "accidents": 1852.101439,
+      "accidentRate": 6.6042,
+      "balance": 206930.162418
     },
     {
       "label": "20년이하",
-      "newGuarantee": 8650.03,
-      "accidents": 758.152974,
-      "accidentRate": 3.4966,
-      "balance": 203197.49901
+      "newGuarantee": 6711.7,
+      "accidents": 854.823383,
+      "accidentRate": 3.584,
+      "balance": 206506.006845
     },
     {
       "label": "7년이하",
-      "newGuarantee": 7141.535,
-      "accidents": 1268.560348,
-      "accidentRate": 5.6471,
-      "balance": 183390.145179
+      "newGuarantee": 4897.895,
+      "accidents": 1214.885942,
+      "accidentRate": 5.8405,
+      "balance": 184123.309484
     },
     {
       "label": "6개월이하",
-      "newGuarantee": 4792.25,
-      "accidents": 576.986691,
-      "accidentRate": 9.0411,
-      "balance": 106614.982081
+      "newGuarantee": 4929.175,
+      "accidents": 954.700873,
+      "accidentRate": 9.1596,
+      "balance": 107174.14477
     },
     {
       "label": "3개월이하",
-      "newGuarantee": 139.5,
-      "accidents": 391.044362,
-      "accidentRate": 9.1152,
-      "balance": 45737.215453
+      "newGuarantee": 430,
+      "accidents": 324.974369,
+      "accidentRate": 9.4261,
+      "balance": 44023.709582
     },
     {
       "label": "값없음",
       "newGuarantee": 0,
       "accidents": 0,
-      "accidentRate": 135.074,
-      "balance": 26.666662
+      "accidentRate": 124.3946,
+      "balance": 26.355183
     }
   ]
 }
